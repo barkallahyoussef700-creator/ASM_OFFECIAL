@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>النتائج والترتيب - ASM OFFICIAL</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 15px;
+  background: #f4f6f2;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+header {
+  background: #087a3c;
+  color: white;
+  padding: 22px 12px;
+  text-align: center;
+  border-radius: 14px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+h2 {
+  color: #087a3c;
+  margin-top: 28px;
+  border-right: 5px solid #e5c900;
+  padding-right: 10px;
+}
+
+.match {
+  background: white;
+  padding: 18px 12px;
+  margin-top: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 7px #00000010;
+}
+
+.match h3 {
+  margin-top: 0;
+}
+
+.teams {
+  font-weight: bold;
+  line-height: 1.8;
+}
+
+.score {
+  font-size: 30px;
+  font-weight: bold;
+  color: #087a3c;
+  margin: 10px;
+}
+
+.scorer {
+  color: #555;
+  font-size: 14px;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 2px 7px #00000010;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 300px;
+  text-align: center;
+}
+
+th {
+  background: #087a3c;
+  color: white;
+  padding: 13px 8px;
+}
+
+td {
+  padding: 13px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:first-child td {
+  font-weight: bold;
+  color: #087a3c;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.points {
+  font-weight: bold;
+}
+
+.back {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px;
+  background: #087a3c;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>⚽ النتائج والترتيب</h1>
+  <p>الجمعية الرياضية بالمحرس</p>
+</header>
+
+<h2>🏆 آخر النتائج</h2>
+
+<div class="match">
+  <h3>المقابلة الأولى</h3>
+  <div class="teams">
+    الجمعية الرياضية بالمحرس
+    <br>
+    نادي صوفيا لكرة القدم
+  </div>
+  <div class="score">0 - 0</div>
+</div>
+
+<div class="match">
+  <h3>المقابلة الثانية</h3>
+  <div class="teams">
+    الجمعية الرياضية بالمحرس
+    <br>
+    نادي ساقية الزيت
+  </div>
+  <div class="score">1 - 0</div>
+  <p class="scorer">⚽ مسجّل الهدف: يوسف قميحة</p>
+</div>
+
+<h2>📊 ترتيب البطولة</h2>
+
+<div class="table-container">
+<table>
+  <thead>
+    <tr>
+      <th>الرتبة</th>
+      <th>الفريق</th>
+      <th>النقاط</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>الجمعية الرياضية بالمحرس</td>
+      <td class="points">7</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>نادي سيفاكس</td>
+      <td class="points">6</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>نادي ساقية الزيت</td>
+      <td class="points">4</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>مستقبل اللوزة</td>
+      <td class="points">4</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>نادي صوفيا</td>
+      <td class="points">2</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>أمل بئر علي</td>
+      <td class="points">1</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>نادي الشعال</td>
+      <td class="points">0</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<a class="back" href="index.html">العودة إلى الصفحة الرئيسية</a>
+
+</body>
+</html>
