@@ -8,5 +8,12 @@
   "background_color": "#f3f5f2",
   "theme_color": "#07552f",
   "lang": "ar",
-  "dir": "rtl"
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./file_00000000ad649243b2142d997e95fc59.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
 }
