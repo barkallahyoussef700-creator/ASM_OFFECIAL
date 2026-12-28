@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<title>تنزيل تطبيق ASM</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #07552f;
+  color: white;
+  padding: 50px 20px;
+}
+button {
+  background: #ffdd00;
+  color: #07552f;
+  border: none;
+  border-radius: 15px;
+  padding: 18px 25px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+a { color: white; }
+</style>
+</head>
+<body>
+
+<h1>💚💛 ASM OFFICIAL</h1>
+
+<button id="install">📲 تنزيل تطبيق ASM<br>
+Installer l’application ASM</button>
+
+<p id="message"></p>
+
+<a href="index.html">الرجوع للرئيسية</a>
+
+<script>
+let installPrompt;
+const message = document.getElementById("message");
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  installPrompt = e;
+});
+
+document.getElementById("install").onclick = async () => {
+  if (installPrompt) {
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null;
+  } else {
+    message.textContent =
+      "افتح الموقع في Chrome على Android ثم اختر تثبيت التطبيق من القائمة.";
+  }
+};
+
+window.addEventListener("appinstalled", () => {
+  message.textContent = "تم تثبيت تطبيق ASM بنجاح!";
+});
+</script>
+
+</body>
+</html>
