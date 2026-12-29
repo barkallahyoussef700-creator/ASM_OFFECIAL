@@ -11,7 +11,8 @@ background:#075b32;
 color:white;
 font-family:Arial,sans-serif;
 text-align:center;
-padding:25px;
+padding:20px;
+margin:0;
 }
 
 h1{
@@ -21,25 +22,82 @@ color:#ffdf00;
 .news{
 background:white;
 color:#075b32;
-padding:25px;
+padding:20px;
 margin:25px auto;
 border-radius:15px;
 max-width:500px;
-line-height:1.9;
 text-align:right;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.post-header{
+display:flex;
+align-items:center;
+gap:12px;
+border-bottom:1px solid #ddd;
+padding-bottom:12px;
+margin-bottom:15px;
+}
+
+.logo{
+width:45px;
+height:45px;
+border-radius:50%;
+background:#075b32;
+color:#ffdf00;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:14px;
+}
+
+.post-info strong{
+display:block;
+font-size:15px;
+}
+
+.date{
+color:#777;
+font-size:12px;
+margin-top:5px;
 }
 
 .news h2{
 color:#075b32;
+font-size:19px;
 text-align:center;
+line-height:1.7;
 }
 
-a{
+.news p{
+line-height:1.9;
+font-size:15px;
+}
+
+.download{
+display:block;
+background:#075b32;
+color:white;
+padding:13px;
+margin-top:20px;
+border-radius:10px;
+text-decoration:none;
+text-align:center;
+font-weight:bold;
+border:0;
+width:100%;
+box-sizing:border-box;
+font-size:15px;
+cursor:pointer;
+}
+
+a.back{
 display:block;
 background:#ffdf00;
 color:#075b32;
 padding:15px;
-margin:20px auto;
+margin:25px auto;
 border-radius:12px;
 text-decoration:none;
 font-weight:bold;
@@ -53,25 +111,17 @@ max-width:400px;
 <h1>📰 آخر الأخبار</h1>
 <p>الجمعية الرياضية بالمحرس</p>
 
-<div class="news">
-<h2>لقاء تشاوري مفتوح لأحباء الجمعية الرياضية بالمحرس</h2>
+<!-- الخبر الجديد -->
+<div class="news" id="news1">
 
-<p>
-تدعو الهيئة المديرة للجمعية الرياضية بالمحرس كافة الأحباء واللاعبين القدامى وأبناء الجمعية بالخارج إلى لقاء تشاوري بمقهى عليسة بالمحرس، لتدارس وضعية الجمعية ومناقشة آفاقها المستقبلية وسبل دعمها.
-</p>
-
-<p>
-وتبقى المشاركة عن بُعد متاحة عبر Messenger وWhatsApp وGoogle Meet لكل من يتعذر عليه الحضور.
-</p>
-
-<p>📍 المكان: مقهى عليسة – المحرس</p>
-<p>📅 التاريخ: الأحد 27 ديسمبر 2026</p>
-<p>🕠 التوقيت: 17:30</p>
-
-<p><strong>💚💛 معًا من أجل مستقبل أفضل للجمعية الرياضية بالمحرس.</strong></p>
+<div class="post-header">
+<div class="logo">ASM</div>
+<div class="post-info">
+<strong>الجمعية الرياضية بالمحرس</strong>
+<div class="date">📅 28 ديسمبر 2026</div>
+</div>
 </div>
 
-<div class="news">
 <h2>لقاء تشاركي حول واقع الجمعية الرياضية بالمحرس وآفاقها المستقبلية</h2>
 
 <p>
@@ -94,9 +144,69 @@ max-width:400px;
 </p>
 
 <p><strong>💚💛 يداً بيد من أجل جمعية قوية ومستقبل أفضل لشباب المحرس.</strong></p>
+
+<button class="download" onclick="downloadNews('news1','اللقاء-التشاركي-28-ديسمبر-2026')">
+⬇️ تنزيل الخبر
+</button>
+
 </div>
 
-<a href="index.html">🏠 العودة للرئيسية</a>
+
+<!-- الخبر السابق -->
+<div class="news" id="news2">
+
+<div class="post-header">
+<div class="logo">ASM</div>
+<div class="post-info">
+<strong>الجمعية الرياضية بالمحرس</strong>
+<div class="date">📅 25 ديسمبر 2026</div>
+</div>
+</div>
+
+<h2>لقاء تشاوري مفتوح لأحباء الجمعية الرياضية بالمحرس</h2>
+
+<p>
+تدعو الهيئة المديرة للجمعية الرياضية بالمحرس كافة الأحباء واللاعبين القدامى وأبناء الجمعية بالخارج إلى لقاء تشاوري بمقهى عليسة بالمحرس، لتدارس وضعية الجمعية ومناقشة آفاقها المستقبلية وسبل دعمها.
+</p>
+
+<p>
+وتبقى المشاركة عن بُعد متاحة عبر Messenger وWhatsApp وGoogle Meet لكل من يتعذر عليه الحضور.
+</p>
+
+<p>📍 المكان: مقهى عليسة – المحرس</p>
+<p>📅 التاريخ: الأحد 27 ديسمبر 2026</p>
+<p>🕠 التوقيت: 17:30</p>
+
+<p><strong>💚💛 معًا من أجل مستقبل أفضل للجمعية الرياضية بالمحرس.</strong></p>
+
+<button class="download" onclick="downloadNews('news2','اللقاء-التشاوري-25-ديسمبر-2026')">
+⬇️ تنزيل الخبر
+</button>
+
+</div>
+
+<a class="back" href="index.html">🏠 العودة للرئيسية</a>
+
+<script>
+function downloadNews(id, filename){
+  const card = document.getElementById(id).cloneNode(true);
+  const button = card.querySelector("button");
+  if(button) button.remove();
+
+  const text = card.innerText;
+  const blob = new Blob(["\uFEFF" + text], {
+    type:"text/plain;charset=utf-8"
+  });
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename + ".txt";
+  link.click();
+
+  URL.revokeObjectURL(url);
+}
+</script>
 
 </body>
 </html>
