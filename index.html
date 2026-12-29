@@ -1,164 +1,139 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <link rel="manifest" href="./manifest.json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07552f">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#07552f">
-  <title>ASM OFFICIAL | الجمعية الرياضية بالمحرس</title>
-  <style>
-    * { box-sizing: border-box; }
-    <script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./service-worker.js")
-        .catch((error) => console.log("Service Worker registration failed:", error));
-    });
-  }
-</script>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f3f5f2;
-      color: #17251c;
-    }
-    header {
-      background: #07552f;
-      color: white;
-      text-align: center;
-      padding: 28px 15px;
-      border-bottom: 5px solid #e5c52b;
-    }
-    header h1 { margin: 0; font-size: 29px; }
-    header p { margin: 9px 0 0; }
-    nav {
-      display: flex;
-      overflow-x: auto;
-      gap: 18px;
-      padding: 14px;
-      background: #063d25;
-      white-space: nowrap;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
+<link rel="manifest" href="./manifest.json">
+<title>ASM OFFICIAL</title>
 
+<style>
+* { box-sizing: border-box; }
 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(160deg, #08783c, #032c19);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
 
-    main { padding: 16px; max-width: 850px; margin: auto; }
-    .welcome {
-      background: white;
-      padding: 20px;
-      border-radius: 14px;
-      border-right: 5px solid #e5c52b;
-      margin-bottom: 18px;
-    }
-    section {
-      background: white;
-      padding: 18px;
-      margin: 15px 0;
-      border-radius: 14px;
-      box-shadow: 0 2px 8px #0000000d;
-    }
-    h2 { color: #07552f; margin-top: 0; }
-    .item {
-      padding: 12px 0;
-      border-bottom: 1px solid #e5e5e5;
-    }
-    .tag {
-      color: #07552f;
-      font-weight: bold;
-      font-size: 13px;
-    }
-    footer {
-      background: #063d25;
-      color: white;
-      text-align: center;
-      padding: 22px;
-      margin-top: 25px;
-    }
-  </style>
+header {
+  padding: 25px 15px 15px;
+}
+
+.logo {
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 12px 0 5px;
+  color: #ffdf00;
+}
+
+header p {
+  margin: 5px;
+  font-size: 18px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 18px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #087b35;
+  color: white;
+  text-decoration: none;
+  border: 2px solid #e5c52b;
+  border-radius: 18px;
+  min-height: 105px;
+  padding: 14px 8px;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px #0003;
+}
+
+.btn span {
+  font-size: 30px;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+footer {
+  padding: 20px;
+  color: #ffdf00;
+  font-weight: bold;
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <h1>ASM OFFICIAL</h1>
-    <p>الجمعية الرياضية بالمحرس</p>
-    <p>الموقع الإعلامي الرسمي للجمعية</p>
-  </header>
 
-  <nav>
-    <a href="#news">الأخبار</a>
-    <a href="#matches">المباريات</a>
-    <a href="#results">النتائج</a>
-    <a href="#gallery">الصور</a>
-    <a href="#about">عن الجمعية</a>
-  </nav>
-  
+<header>
+  <img class="logo"
+  src="file_00000000ad649243b2142d997e95fc59.png"
+  alt="شعار الجمعية">
+  <h1>ASM OFFICIAL</h1>
+  <p>الجمعية الرياضية بالمحرس</p>
+</header>
 
-  
-    <div class="welcome">
-      <h2>مرحبا بكم في ASM OFFICIAL</h2>
-      <p>تابعوا آخر أخبار الجمعية الرياضية بالمحرس ومواعيد المباريات والنتائج والتغطيات الإعلامية.</p>
-    </div>
+<main class="menu">
 
-    <section id="news">
-  <h2>📰 آخر الأخبار</h2>
-  <div class="item">
-    <p>تابعوا آخر مستجدات وأخبار الجمعية الرياضية بالمحرس.</p>
-    <a href="news.html">اقرأ آخر الأخبار ←</a>
-  </
+<a class="btn" href="news.html">
+<span>📰</span>آخر الأخبار
+</a>
 
-    <section id="matches">
-  <h2>⚽ المباريات القادمة</h2>
-  <div class="item">
-    <p>موعد المقابلة القادمة: لم يُحدّد بعد.</p>
-    <a href="matches.html">عرض تفاصيل المباريات ←</a>
-  </div>
-    </section>
+<a class="btn" href="results.html">
+<span>🏆</span>النتائج والترتيب
+</a>
 
-    <section id="results">
-  <h2>🏆 النتائج</h2>
-  <div class="item">
-    <p>تابعوا آخر نتائج الجمعية الرياضية بالمحرس وترتيب البطولة.</p>
-    <a href="results.html">عرض النتائج والترتيب ←</a>
-  </div>
-    </section>
+<a class="btn" href="matches.html">
+<span>⚽</span>المباريات القادمة
+</a>
 
-    <section id="gallery">
-  <h2>📸 مكتبة الصور</h2>
-  <div class="item">
-    <p>اكتشفوا صور المباريات والتدريبات واللاعبين والجمهور.</p>
-    <a href="gallery.html">استكشف مكتبة الصور ←</a>
-  </div>
-    </section>
-    <section id="youth-results">
-  <h2>⚽ نتائج الأواسط والأصاغر</h2>
-  <p>نتائج المقابلات سيتم تحديثها قريباً.</p>
-</section>
+<a class="btn" href="archive.html">
+<span>📚</span>أرشيف الجمعية
+</a>
 
-<section id="club-shop">
-  <h2>👕 ملابس الجمعية للبيع</h2>
-  <div class="item">
-    <p>اكتشف القميص الجديد للجمعية.</p>
-    <a href="shop.html">← عرض ملابس الجمعية</a>
-  </div>
-</section>
+<a class="btn" href="gallery.html">
+<span>📸</span>مكتبة الصور
+</a>
 
-    <section id="about">
-      <h2>💚 عن الجمعية</h2>
-      <p>الجمعية الرياضية بالمحرس (ASM).</p>
-    </section>
-  </main>
+<a class="btn" href="youth.html">
+<span>⚽</span>نتائج الأواسط والأصاغر
+</a>
 
-  <footer>
-    <strong>ASM OFFICIAL</strong>
-    <p>الجمعية الرياضية بالمحرس</p>
-    <small>© جميع الحقوق محفوظة</small>
-  </footer>
+<a class="btn" href="shop.html">
+<span>👕</span>ملابس الجمعية المعروضة للبيع
+</a>
+
+</main>
+
+<footer>💚💛 ديما ASM — معًا من أجل الصعود</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
+
 </body>
 </html>
-
