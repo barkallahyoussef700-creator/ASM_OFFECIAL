@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "asm-official-v1";
+const CACHE_NAME = "asm-official-v2";
 
 const FILES_TO_CACHE = [
   "./",
